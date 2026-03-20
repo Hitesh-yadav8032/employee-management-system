@@ -1,0 +1,88 @@
+body{
+    background-color: rgb(190, 197, 195);
+    margin: 5px;
+    border: 5px solid rgb(31, 31, 121) ;
+    padding: 20px;
+    border-radius: 30px;
+}
+  
+#title{
+    text-align: center;
+    font-size: 50px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(31, 31, 121);
+    border-radius: 20px;
+    background-color: rgb(27, 146, 106);
+    margin-top: auto;
+    margin-bottom: 10px;
+    border: 5px solid rgb(31, 31, 121);
+}
+#nav{
+    border: 20px;
+    background-color: aquamarine;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 20px;
+    height: 40px;
+    display: flex;
+    border:5px solid rgb(31, 31, 121);
+
+}
+
+.nav-item{
+    margin: 10px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    
+}
+#content{
+    text-align: center;
+    background-color: rgb(92, 163, 139);
+    border-radius: 200px;
+    height: 40px;
+    padding : 20px;
+    margin: 10px;
+}
+#content2{
+    height: 300px;
+    border: 5px solid rgb(31, 31, 121);
+    border-radius: 20px;
+    padding: 10px;
+    margin: 10px;
+    display: flex;
+    gap: 20px;
+}
+.show{
+    height: 290px;
+    border: 5px solid rgb(31, 31, 121);
+    width: 50%;
+    border-radius: 20px;
+    text-align: center;
+    color: silver;
+    background-color: black;
+}
+.show2{
+
+    border: 5px solid rgb(31, 31, 121);
+    width: auto;
+    border-radius: 20px;
+    height: 128px;
+    margin: 5px;
+    background-color: silver;
+    color: black;
+    font-weight: bold;
+}
+
+.i{
+    width: auto;
+    height: 128px;
+    border-radius: 20px;
+}
+#about{
+    border: 5px solid rgb(31, 31, 121);
+    border-radius: 20px;
+    padding: 10px;
+    margin: 10px;
+    background-color: rgb(92, 163, 139);
+    text-align: center;
+}

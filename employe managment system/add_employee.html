@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Employees</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <body>
+    <div id="title">Employee Management System</div>
+    <div id="nav">
+        <div class="nav-item">
+            <a href="index.html">Home</a></div>
+        <div class="nav-item">
+            <a href="add_employee.html">Add Employee</a></div>      
+        <div class="nav-item">
+            <a href="view_employees.html">View Employees</a></div>
+    </div>
+    <div id="data">
+        <h2 class="welcome">Add Employee</h2>
+        <form>
+            <label for="empid">Employee ID:</label><br>
+            <input type="text" id="empid" name="empid" required><br>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br>
+           
+            <label for="department">department:</label><br>
+            <input type="text" id="department" name="department" required><br>
+            <label for="contact">Contact:</label>
+            <input type="tel"  id="contact" name="contact" required><br>
+             <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br>
+            
+            <button onclick="add_employee()">Add</button>
+        </form>
+        <P id="done"></P>
+    </div>
+    <script src="add.js"></script>
+</body>
+</html>
